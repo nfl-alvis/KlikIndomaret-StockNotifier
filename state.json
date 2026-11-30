@@ -408,8 +408,8 @@
     },
     "20031318": {
       "status": "available",
-      "price": 25500,
-      "final_price": 25500,
+      "price": 25300,
+      "final_price": 25300,
       "discount_text": null,
       "qty_struk": null,
       "name": "Good Day Kopi Instant Cappuccino W/Coklat Granul 10X25g",
@@ -446,6 +446,10 @@
         {
           "d": "2026-11-30",
           "p": 25500
+        },
+        {
+          "d": "2026-12-01",
+          "p": 25300
         }
       ]
     },
