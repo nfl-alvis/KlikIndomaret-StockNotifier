@@ -786,13 +786,13 @@
       ]
     },
     "20128719": {
-      "status": "available",
+      "status": "unavailable",
       "price": 10000,
       "final_price": 10000,
       "discount_text": null,
       "qty_struk": null,
       "name": "So Klin Softergent Powder Lavender & Lily 375G",
-      "selling": true,
+      "selling": null,
       "price_history": [
         {
           "d": "2026-10-07",
@@ -855,7 +855,6 @@
       "10000178",
       "10000442",
       "10010805",
-      "20140636",
       "10010804",
       "10005838",
       "10038881",
@@ -869,7 +868,8 @@
       "20140913",
       "10008469",
       "20077116",
-      "20006644"
+      "20006644",
+      "20018272"
     ]
   },
   "bot": {
