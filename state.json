@@ -338,8 +338,8 @@
     },
     "20046862": {
       "status": "available",
-      "price": 4400,
-      "final_price": 4400,
+      "price": 4600,
+      "final_price": 4600,
       "discount_text": null,
       "qty_struk": null,
       "name": "Ultra Mimi Susu Cair Uht Full Cream 125Ml",
@@ -352,6 +352,10 @@
         {
           "d": "2026-11-02",
           "p": 4400
+        },
+        {
+          "d": "2026-12-16",
+          "p": 4600
         }
       ]
     },
