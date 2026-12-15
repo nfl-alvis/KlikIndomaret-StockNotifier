@@ -561,8 +561,8 @@
     },
     "20009722": {
       "status": "available",
-      "price": 8900,
-      "final_price": 8900,
+      "price": 9200,
+      "final_price": 9200,
       "discount_text": null,
       "qty_struk": null,
       "name": "Pocari Sweat Minuman Isotonik 500Ml ",
@@ -579,6 +579,10 @@
         {
           "d": "2026-11-02",
           "p": 8900
+        },
+        {
+          "d": "2026-12-16",
+          "p": 9200
         }
       ]
     },
