@@ -402,8 +402,8 @@
     },
     "20140181": {
       "status": "available",
-      "price": 42500,
-      "final_price": 42500,
+      "price": 43000,
+      "final_price": 43000,
       "discount_text": null,
       "qty_struk": null,
       "name": "Kapal Api Kopi Bubuk Special Merah 250G",
@@ -424,6 +424,10 @@
         {
           "d": "2026-11-17",
           "p": 42500
+        },
+        {
+          "d": "2026-12-17",
+          "p": 43000
         }
       ]
     },
