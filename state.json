@@ -323,8 +323,8 @@
     },
     "20121514": {
       "status": "available",
-      "price": 23200,
-      "final_price": 23200,
+      "price": 22200,
+      "final_price": 22200,
       "discount_text": null,
       "qty_struk": 4,
       "name": "Le Minerale Air Mineral 15L",
@@ -341,6 +341,10 @@
         {
           "d": "2026-12-16",
           "p": 23200
+        },
+        {
+          "d": "2026-12-17",
+          "p": 22200
         }
       ]
     },
