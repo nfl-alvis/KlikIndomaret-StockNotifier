@@ -436,13 +436,13 @@
       ]
     },
     "20100796": {
-      "status": "unavailable",
+      "status": "available",
       "price": 22500,
       "final_price": 22500,
       "discount_text": null,
       "qty_struk": null,
       "name": "Torabika Kopi Instant Creamy Latte 10X22g",
-      "selling": null,
+      "selling": true,
       "price_history": [
         {
           "d": "2026-10-07",
