@@ -123,13 +123,13 @@
       ]
     },
     "20093221": {
-      "status": "available",
+      "status": "unavailable",
       "price": 3300,
       "final_price": 3300,
       "discount_text": null,
       "qty_struk": null,
       "name": "Indomie Mi Instan Goreng Ayam Geprek 85G",
-      "selling": true,
+      "selling": null,
       "price_history": [
         {
           "d": "2026-10-07",
@@ -146,13 +146,13 @@
       ]
     },
     "20140674": {
-      "status": "available",
+      "status": "unavailable",
       "price": 15400,
       "final_price": 15400,
       "discount_text": null,
       "qty_struk": null,
       "name": "Sedaap Mie Mie Instant Ayam Bawang 5X71G",
-      "selling": true,
+      "selling": null,
       "price_history": [
         {
           "d": "2026-10-07",
@@ -927,13 +927,13 @@
       "10013100",
       "10003974",
       "10012753",
-      "10008989",
       "10012338",
       "20016512",
       "20140913",
       "10008469",
       "20077116",
-      "20006644"
+      "20006644",
+      "20018272"
     ]
   },
   "bot": {
