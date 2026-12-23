@@ -284,8 +284,8 @@
     },
     "10000426": {
       "status": "available",
-      "price": 7100,
-      "final_price": 7100,
+      "price": 6600,
+      "final_price": 6600,
       "discount_text": null,
       "qty_struk": null,
       "name": "Aqua Air Mineral 1500Ml",
@@ -322,6 +322,10 @@
         {
           "d": "2026-12-16",
           "p": 7100
+        },
+        {
+          "d": "2026-12-24",
+          "p": 6600
         }
       ]
     },
