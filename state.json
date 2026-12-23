@@ -511,8 +511,8 @@
     },
     "20076052": {
       "status": "available",
-      "price": 13300,
-      "final_price": 13300,
+      "price": 12800,
+      "final_price": 12800,
       "discount_text": null,
       "qty_struk": null,
       "name": "Pucuk Harum Minuman Teh Melati 1.3L",
@@ -561,6 +561,10 @@
         {
           "d": "2026-12-10",
           "p": 13300
+        },
+        {
+          "d": "2026-12-24",
+          "p": 12800
         }
       ]
     },
