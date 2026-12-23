@@ -566,8 +566,8 @@
     },
     "20100143": {
       "status": "available",
-      "price": 4900,
-      "final_price": 4900,
+      "price": 4500,
+      "final_price": 4500,
       "discount_text": null,
       "qty_struk": null,
       "name": "Ultra Teh Kotak Apple 300Ml",
@@ -584,6 +584,10 @@
         {
           "d": "2026-12-16",
           "p": 4900
+        },
+        {
+          "d": "2026-12-24",
+          "p": 4500
         }
       ]
     },
