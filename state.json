@@ -170,8 +170,8 @@
     },
     "10017287": {
       "status": "available",
-      "price": 26000,
-      "final_price": 26000,
+      "price": 26700,
+      "final_price": 26700,
       "discount_text": null,
       "qty_struk": null,
       "name": "Telur Ayam Negeri Curah",
@@ -260,6 +260,10 @@
         {
           "d": "2026-12-27",
           "p": 26000
+        },
+        {
+          "d": "2027-01-01",
+          "p": 26700
         }
       ]
     },
